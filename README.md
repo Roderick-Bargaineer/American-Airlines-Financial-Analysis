@@ -10,7 +10,7 @@ Why can airline revenue growth fail to translate into higher operating profitabi
 
 ## Executive dashboard
 
-![Tableau financial overview](images/tableau_dashboard.png)
+![Tableau financial overview](tableau_dashboard.png)
 
 ## Key findings from the saved workbook
 
@@ -40,13 +40,13 @@ Forecast results are conditional on the workbook assumptions; they are not compa
 
 ## Excel executive summary
 
-![Excel executive summary](images/excel_dashboard.png)
+![Excel executive summary](excel_dashboard.png)
 
 ## Project files
 
-- [Excel financial model](excel/AAL%20Financial%20Analysis.xlsx) — nine worksheets covering source data, operating statistics, KPIs, expense variance, forecasting, sensitivity, validation and executive reporting.
-- [Packaged Tableau workbook](tableau/AAL%20Forecast%20Overview%20-%20Recovered.twbx) — quarterly revenue, operating income, operating margin and year-over-year growth dashboard.
-- [Dashboard images](images/) — static previews of the Excel and Tableau deliverables.
+- [Excel financial model](AAL%20Financial%20Analysis.xlsx) — nine worksheets covering source data, operating statistics, KPIs, expense variance, forecasting, sensitivity, validation and executive reporting.
+- [Packaged Tableau workbook](AAL%20Forecast%20Overview%20-%20Recovered.twbx) — quarterly revenue, operating income, operating margin and year-over-year growth dashboard.
+- [Excel dashboard image](excel_dashboard.png) and [Tableau dashboard image](tableau_dashboard.png) — static previews of the deliverables.
 
 ## Methodology
 
